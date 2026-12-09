@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cifras"
+version = "0.1.0"
+description = "Check that every number in an LLM answer comes from the data or a simple calculation, without calling a model."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jesús González Asenjo" }]
+keywords = ["llm", "hallucination", "numbers", "verification"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/JesusGonzalezAI/cifras"
+
+[tool.setuptools]
+packages = ["cifras"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
